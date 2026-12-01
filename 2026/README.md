@@ -6,6 +6,7 @@
 
 | 日期 | 简报 | 关键词 |
 | --- | --- | --- |
+| 12-01 | [AI简报20261201](./AI简报20261201.md) | Claude攻破结构化格密码、385定理Lean验证、Anthropic推迟下一代训练、Cursor并入Grok Build、Seed TTS 3.0、后摩存算一体ISSCC |
 | 11-24 | [AI简报20261124](./AI简报20261124.md) | 黄仁勋复职9520亿美元、GPT-6.2 Lean证明间隙定理、GLM-5.4循环Transformer、Edge0-145B端侧千亿模型、Anthropic债券垃圾级 |
 | 11-23 | [AI简报20261123](./AI简报20261123.md) | MiniMax MIM密码分析、OpenAI共享能力上限、METR评测落差、纳维-斯托克斯AI证明、林俊旸50亿美元估值 |
 | 11-22 | [AI简报20261122](./AI简报20261122.md) | 黎曼猜想Lean社区认证、纳指单周跌10.4%、Inkling 2 Mini、混元Hy小模型路线图、Linger本地Agent |
