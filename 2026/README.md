@@ -6,6 +6,7 @@
 
 | 日期 | 简报 | 关键词 |
 | --- | --- | --- |
+| 12-03 | [AI简报20261203](./AI简报20261203.md) | Gemini 4 Live 0.39秒首字、DeepSeek开源昇腾DeepInfer、昇腾超节点集采257.88亿、Groktimus直播暗黑4、Meta Muse Charm 299美元、Trainium3SR双芯片 |
 | 12-02 | [AI简报20261202](./AI简报20261202.md) | 亚马逊Ergo开放权重1.1万亿、阶跃Step 5能效跃迁、英伟达Nemotron 4联盟、文心Unlimited SVG开源、小米DriveFoundry、Kyber Galaxy太空算力 |
 | 12-01 | [AI简报20261201](./AI简报20261201.md) | Claude攻破结构化格密码、385定理Lean验证、Anthropic推迟下一代训练、Cursor并入Grok Build、Seed TTS 3.0、后摩存算一体ISSCC |
 | 11-24 | [AI简报20261124](./AI简报20261124.md) | 黄仁勋复职9520亿美元、GPT-6.2 Lean证明间隙定理、GLM-5.4循环Transformer、Edge0-145B端侧千亿模型、Anthropic债券垃圾级 |
