@@ -6,6 +6,7 @@
 
 | 日期 | 简报 | 关键词 |
 | --- | --- | --- |
+| 12-05 | [AI简报20261205](./AI简报20261205.md) | Qwen4-35B-A3B开源0.55美元/任务、FLUX 3.1三秒出图、OpenAI收入不及预期、HF开源仅落后2–5个月、豆包AI同事全量开放、Poke-Aurora真机榜第一 |
 | 12-04 | [AI简报20261204](./AI简报20261204.md) | Claude解希尔伯特空间不变子空间、Lean4形式化、MiniMax M4 2.74万亿、Prelude 9B全流程开源、MedGemma 2离线医疗、上海创智Nex N3-266B、字节Seed不蒸馏 |
 | 12-03 | [AI简报20261203](./AI简报20261203.md) | Gemini 4 Live 0.39秒首字、DeepSeek开源昇腾DeepInfer、昇腾超节点集采257.88亿、Groktimus直播暗黑4、Meta Muse Charm 299美元、Trainium3SR双芯片 |
 | 12-02 | [AI简报20261202](./AI简报20261202.md) | 亚马逊Ergo开放权重1.1万亿、阶跃Step 5能效跃迁、英伟达Nemotron 4联盟、文心Unlimited SVG开源、小米DriveFoundry、Kyber Galaxy太空算力 |
