@@ -6,6 +6,7 @@
 
 | 日期 | 简报 | 关键词 |
 | --- | --- | --- |
+| 12-09 | [AI简报20261209](./AI简报20261209.md) | Anthropic禁密码分析、智能体互通联盟、Nano Banana 3分层出图、MFlashKV缓存降99.4%、讯飞XONE登顶ReXrank |
 | 12-08 | [AI简报20261208](./AI简报20261208.md) | HappyWan 45秒直出、英伟达Mellanox非公开协议、Cohere Transcribe 2、蚂蚁链zkDTVM、摩根大通智能体支付 |
 | 12-07 | [AI简报20261207](./AI简报20261207.md) | 黎曼猜想百万奖金待认定、英伟达内控重大缺陷、DR Tulu 2模拟互联网、Freehand去脚手架、摩尔线程2万卡交付、MiniMax H3下载2.05亿 |
 | 12-06 | [AI简报20261206](./AI简报20261206.md) | MiniCPM5-15B双奥数金牌、四维光滑庞加莱猜想被证伪、加密算法弱点确认、PQC迁移提前2027、星辰Xing4.1国产训练、DeepSeek循环Transformer |
