@@ -6,6 +6,7 @@
 
 | 日期 | 简报 | 关键词 |
 | --- | --- | --- |
+| 12-12 | [AI简报20261212](./AI简报20261212.md) | GPT-6.3 Astra持久模式、MiniMax MIM分级开放、Anthropic风险上调不确定、商汤Realita实时数字人、Qwen-SVG代码即媒介、Infra岗涨1064% |
 | 12-11 | [AI简报20261211](./AI简报20261211.md) | DeepSeek科创板IPO目标2500亿美元、TRACE Act开源模型实名登记、Claude Duet全球上线、Getty诉Stability败诉、Flung 8B文本扩散、TouchWAM灵巧操作开源 |
 | 12-10 | [AI简报20261210](./AI简报20261210.md) | 谷歌Agent可调Claude/OpenAI、CIA共享涉华情报、Nemotron-Cascade获NeurIPS最佳、Kimi K3.1网络攻击追平Mythos 5、秘塔视频1分钱/秒 |
 | 12-09 | [AI简报20261209](./AI简报20261209.md) | Anthropic禁密码分析、智能体互通联盟、Nano Banana 3分层出图、MFlashKV缓存降99.4%、讯飞XONE登顶ReXrank |
