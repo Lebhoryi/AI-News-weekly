@@ -6,6 +6,7 @@
 
 | 日期 | 简报 | 关键词 |
 | --- | --- | --- |
+| 12-14 | [AI简报20261214](./AI简报20261214.md) | OpenAI 12篇数学手稿称证Schanuel猜想、e与π代数独立、Blacklight 500篇论文随机数当数据、陶哲轩哥白尼式革命、MiniMax接入DeepSeek Flash、Nvidia Nanolize |
 | 12-13 | [AI简报20261213](./AI简报20261213.md) | Andon Labs 15家AI公司全亏、OpenAI 11月未达标42%、《前沿AI模型安全开发技术指南》、Molmo 3开源3D空间理解、Kimi K3.1 Pro昇腾超节点、DeepSeek Harness 0.3.0 |
 | 12-12 | [AI简报20261212](./AI简报20261212.md) | GPT-6.3 Astra持久模式、MiniMax MIM分级开放、Anthropic风险上调不确定、商汤Realita实时数字人、Qwen-SVG代码即媒介、Infra岗涨1064% |
 | 12-11 | [AI简报20261211](./AI简报20261211.md) | DeepSeek科创板IPO目标2500亿美元、TRACE Act开源模型实名登记、Claude Duet全球上线、Getty诉Stability败诉、Flung 8B文本扩散、TouchWAM灵巧操作开源 |
