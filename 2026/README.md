@@ -6,6 +6,7 @@
 
 | 日期 | 简报 | 关键词 |
 | --- | --- | --- |
+| 12-15 | [AI简报20261215](./AI简报20261215.md) | OpenAI Skydive实时视频操控电脑、DeepSeek V4.1-Flash-1214并行工具调用开源、Google常驻Gemini agent、商汤6.9 Flash国产芯片八成推理、ChatGPT与Codex共享token额度 |
 | 12-14 | [AI简报20261214](./AI简报20261214.md) | OpenAI 12篇数学手稿称证Schanuel猜想、e与π代数独立、Blacklight 500篇论文随机数当数据、陶哲轩哥白尼式革命、MiniMax接入DeepSeek Flash、Nvidia Nanolize |
 | 12-13 | [AI简报20261213](./AI简报20261213.md) | Andon Labs 15家AI公司全亏、OpenAI 11月未达标42%、《前沿AI模型安全开发技术指南》、Molmo 3开源3D空间理解、Kimi K3.1 Pro昇腾超节点、DeepSeek Harness 0.3.0 |
 | 12-12 | [AI简报20261212](./AI简报20261212.md) | GPT-6.3 Astra持久模式、MiniMax MIM分级开放、Anthropic风险上调不确定、商汤Realita实时数字人、Qwen-SVG代码即媒介、Infra岗涨1064% |
