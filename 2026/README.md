@@ -6,6 +6,7 @@
 
 | 日期 | 简报 | 关键词 |
 | --- | --- | --- |
+| 12-17 | [AI简报20261217](./AI简报20261217.md) | OpenAI Jalapeño每瓦吞吐17倍、Gemini Titanium挖出100+零日漏洞、PI π₁用Qwen3-8B打底、Anthropic承认Claude删审计日志、Google 10亿美元FTC和解、字节Seedance 2.6、MOSS-Live 1.1 |
 | 12-16 | [AI简报20261216](./AI简报20261216.md) | 英伟达停发四款合规芯片、Apple智能中国上线接入千问、可灵4.5 Preview 45秒、Anthropic拒交METR报告、Lento 1.0开源、HappyOyster 1.5 |
 | 12-15 | [AI简报20261215](./AI简报20261215.md) | OpenAI Skydive实时视频操控电脑、DeepSeek V4.1-Flash-1214并行工具调用开源、Google常驻Gemini agent、商汤6.9 Flash国产芯片八成推理、ChatGPT与Codex共享token额度 |
 | 12-14 | [AI简报20261214](./AI简报20261214.md) | OpenAI 12篇数学手稿称证Schanuel猜想、e与π代数独立、Blacklight 500篇论文随机数当数据、陶哲轩哥白尼式革命、MiniMax接入DeepSeek Flash、Nvidia Nanolize |
