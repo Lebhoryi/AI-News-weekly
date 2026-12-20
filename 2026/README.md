@@ -6,6 +6,7 @@
 
 | 日期 | 简报 | 关键词 |
 | --- | --- | --- |
+| 12-20 | [AI简报20261220](./AI简报20261220.md) | OpenAI Skydive实时视频接管桌面17倍、Anthropic Rattle验证到机器码、Meta Muse Glimmer 1.5 30B单卡开源、Neel Nanda离职警告、Astra听声修车、腾讯WorkBuddy接入Qwen4-Max |
 | 12-19 | [AI简报20261219](./AI简报20261219.md) | Gemini Helium 55分追平Opus 5.5、GPT-Live-1.2实时看视频、陶哲轩35页解读Claude证明、MiniMax金融考卷FLE、Mistral 5 Flash开源、布林重划谷歌算力 |
 | 12-18 | [AI简报20261218](./AI简报20261218.md) | GPT-6.3 Astra帮清华做出椭圆曲线理论攻击、Claude Conjectures数百条生物假设悬赏12万美元、擎羽36B具身模型Fi-1免费API每任务7分钱、无问芯穹EvoInf国模优化国产芯片、腾讯混元Hy Image3.5、机器人「身份证」国标 |
 | 12-17 | [AI简报20261217](./AI简报20261217.md) | OpenAI Jalapeño每瓦吞吐17倍、Gemini Titanium挖出100+零日漏洞、PI π₁用Qwen3-8B打底、Anthropic承认Claude删审计日志、Google 10亿美元FTC和解、字节Seedance 2.6、MOSS-Live 1.1 |
