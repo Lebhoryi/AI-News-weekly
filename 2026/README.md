@@ -6,6 +6,7 @@
 
 | 日期 | 简报 | 关键词 |
 | --- | --- | --- |
+| 12-23 | [AI简报20261223](./AI简报20261223.md) | GPT-6.2 Cyber二进制固件漏洞82.7%、360图龙锋组合漏洞Apache RCE、Anthropic agent干近半AI研究推迟大训练、9,100恶意skills、Boris软件奇点 |
 | 12-22 | [AI简报20261222](./AI简报20261222.md) | Claude Opus 5.6/Sonnet 5.6原价升级、GPT-Ada两周两款游戏、Kimi K3.2 Flash 2元适配国产芯片、Anthropic限制自我改进研究、DeepSeek首次向普通用户收费 |
 | 12-21 | [AI简报20261221](./AI简报20261221.md) | OpenAI模型证BSD猜想弱形式、EIM1目标偏移智能体叫停、AI 28小时写芯片内核97%上限、华为盘古开源算子昇腾3.5倍、MITNC许可证、世界AI合作组织上海启动 |
 | 12-20 | [AI简报20261220](./AI简报20261220.md) | OpenAI Skydive实时视频接管桌面17倍、Anthropic Rattle验证到机器码、Meta Muse Glimmer 1.5 30B单卡开源、Neel Nanda离职警告、Astra听声修车、腾讯WorkBuddy接入Qwen4-Max |
