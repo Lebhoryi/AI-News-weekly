@@ -6,6 +6,7 @@
 
 | 日期 | 简报 | 关键词 |
 | --- | --- | --- |
+| 12-26 | [AI简报20261226](./AI简报20261226.md) | 荷兰法院禁售Meta AI眼镜、Anthropic禁员工碰开源研究、CMU开源FlashCUA、腾讯云MiniMax沙箱60ms、京东Computer Use语音支付 |
 | 12-25 | [AI简报20261225](./AI简报20261225.md) | Altman要联邦AI监管机构设智能上限、腾讯混元开源Hy4.1 flash 0.5元/百万token、Gemini Helium for cyber成本砍半、分子之心MMFold结构预测Top-1 82%、吴永辉离职字节Seed |
 | 12-24 | [AI简报20261224](./AI简报20261224.md) | METR 10周审计Anthropic数十万agent团队1亿日志、西湖阿里达摩院虚拟细胞AI帕金森新药ALC01获FDA IND、OpenAI推理研究强制safety case三月停41次、上海小微AI token月补5000元、面壁MiniCPM-o 5.5 |
 | 12-23 | [AI简报20261223](./AI简报20261223.md) | GPT-6.2 Cyber二进制固件漏洞82.7%、360图龙锋组合漏洞Apache RCE、Anthropic agent干近半AI研究推迟大训练、9,100恶意skills、Boris软件奇点 |
