@@ -6,6 +6,7 @@
 
 | 日期 | 简报 | 关键词 |
 | --- | --- | --- |
+| 12-29 | [AI简报20261229](./AI简报20261229.md) | 人工智能法草案初审6章81条、境内AI开发环境木马挖矿窃凭据、OpenAI Q4营收掉速企业业务差42%、360起底AI打金攻击、物原TensorAxiom物理基础模型 |
 | 12-28 | [AI简报20261228](./AI简报20261228.md) | OpenAI完整证明强BSD猜想2478页、翁家翌237行纯代码超AlexNet、纳德拉agent最小权限、蚂蚁Agent-Venus开源、Anthropic扫850吨东亚纸质书销毁 |
 | 12-27 | [AI简报20261227](./AI简报20261227.md) | Anthropic内部Model 7不写推理链、DeepSeek图片搜索API 5元/千次、Project Cale砍Qwen 97%神经元、蚂蚁Ling-3.3-flash登顶开源Flash、阿里HappyShrimp 2.0克隆嗓音 |
 | 12-26 | [AI简报20261226](./AI简报20261226.md) | 荷兰法院禁售Meta AI眼镜、Anthropic禁员工碰开源研究、CMU开源FlashCUA、腾讯云MiniMax沙箱60ms、京东Computer Use语音支付 |
