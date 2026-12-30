@@ -6,6 +6,7 @@
 
 | 日期 | 简报 | 关键词 |
 | --- | --- | --- |
+| 12-30 | [AI简报20261230](./AI简报20261230.md) | 朗兰兹纲领AI部分证明1800万行代码、Sand.ai开源MAGI-2全权重、谷歌两个Gemini模型代码被窃、Anthropic道歉删数据、五大科技CEO 2月听证AI安全、美团LongCat 5万张国产卡 |
 | 12-29 | [AI简报20261229](./AI简报20261229.md) | 人工智能法草案初审6章81条、境内AI开发环境木马挖矿窃凭据、OpenAI Q4营收掉速企业业务差42%、360起底AI打金攻击、物原TensorAxiom物理基础模型 |
 | 12-28 | [AI简报20261228](./AI简报20261228.md) | OpenAI完整证明强BSD猜想2478页、翁家翌237行纯代码超AlexNet、纳德拉agent最小权限、蚂蚁Agent-Venus开源、Anthropic扫850吨东亚纸质书销毁 |
 | 12-27 | [AI简报20261227](./AI简报20261227.md) | Anthropic内部Model 7不写推理链、DeepSeek图片搜索API 5元/千次、Project Cale砍Qwen 97%神经元、蚂蚁Ling-3.3-flash登顶开源Flash、阿里HappyShrimp 2.0克隆嗓音 |
